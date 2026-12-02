@@ -1,0 +1,111 @@
+/* Write your CSS code here */
+.registation-form-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+@media screen and (max-width: 767px) {
+  .registation-form-container {
+    flex-direction: column;
+    justify-content: start;
+    padding-top: 50px;
+  }
+}
+.form-title {
+  color: #ea580c;
+  font-family: 'Roboto';
+  font-size: 48px;
+  font-weight: bold;
+}
+@media screen and (max-width: 767px) {
+  .form-title {
+    font-size: 36px;
+  }
+}
+.view-container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 350px;
+  padding: 20px;
+  border-radius: 16px;
+  min-height: 310px;
+}
+@media screen and (min-width: 768px) {
+  .view-container {
+    max-width: 450px;
+    flex-shrink: 0;
+    box-shadow: 0px 4px 16px 0px #bfbfbf;
+    padding: 48px 64px 48px 64px;
+  }
+}
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.error-message {
+  color: #ff0b37;
+  font-family: 'Roboto';
+  font-size: 12px;
+  align-self: start;
+  margin-top: 3px;
+  margin-bottom: 0px;
+  line-height: 16px;
+}
+.submit-button {
+  color: #ffffff;
+  background-color: #ea580c;
+  font-size: 12px;
+  font-family: 'Roboto';
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 8px 16px 8px 16px;
+  margin-top: 20px;
+  margin-bottom: 2px;
+}
+@media screen and (max-width: 767px) {
+  .submit-button {
+    width: 100%;
+  }
+}
+.success-image {
+  width: 72px;
+}
+.name-input-field {
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 500;
+  color: #9aa5b1;
+  border: 1px solid;
+  border-radius: 4px;
+  padding: 8px 16px 8px 16px;
+  margin-top: 5px;
+  outline: none;
+  line-height: 16px;
+}
+.error-field {
+  border: 1px solid #ff0b37;
+  background-color: #fef2f4;
+}
+.input-container {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+  width: 100%;
+}
+.input-label {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 16px;
+  margin-bottom: 0px;
+}
